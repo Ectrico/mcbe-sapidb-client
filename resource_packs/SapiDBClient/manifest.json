@@ -1,0 +1,24 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SapiDBClient",
+    "description": "My resource pack description",
+    "uuid": "f1c665ad-adf2-444b-82d3-e78f4d28dccb",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 30]
+  },
+  "modules": [
+    {
+      "description": "My Resource Pack",
+      "type": "resources",
+      "uuid": "503fe660-142b-46a2-8fec-34a54e944720",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "961404aa-f667-44bd-b084-848ac3bd9468",
+      "version": [1, 0, 0]
+    }
+  ]
+}

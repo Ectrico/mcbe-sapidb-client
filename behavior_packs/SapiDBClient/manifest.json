@@ -1,0 +1,34 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "SapiDBClient",
+    "description": "My behavior pack description",
+    "uuid": "961404aa-f667-44bd-b084-848ac3bd9468",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 30]
+  },
+  "modules": [
+    {
+      "description": "Script resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "90aeefaa-b9c9-45c7-964e-cf734d94a8b5",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "beta"
+    },
+    {
+      "module_name": "@minecraft/server-net",
+      "version": "beta"
+    },
+    {
+      "uuid": "f1c665ad-adf2-444b-82d3-e78f4d28dccb",
+      "version": [1, 0, 0]
+    }
+  ]
+}
